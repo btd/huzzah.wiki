@@ -1,5 +1,5 @@
-1. [Install awslogs agent](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/QuickStartEC2Instance.html).
-2. Add example config to `/var/awslogs/etc/config/` like:
+## 1. [Install awslogs agent](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/QuickStartEC2Instance.html).
+## 2. Add example config to `/var/awslogs/etc/config/` like:
 ```
 [/home/ubuntu/api/log/debug.log]
 file = /home/ubuntu/api/log/debug.log
@@ -7,8 +7,8 @@ log_group_name = api-0.1.0-debug
 log_stream_name = {instance_id}
 datetime_format = %Y-%m-%d %H:%M:%S,%f
 ```
-3. Create such config in your project:
-```
+## 3. Create such config in your project:
+```js
 'use strict';
 
 const fs = require('fs');
